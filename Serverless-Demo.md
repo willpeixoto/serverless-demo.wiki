@@ -1,2 +1,6 @@
 Welcome to the serverless-demo wiki!
-Vamos criar um projeto back-end que usa várias funcionalidades e boas práticas para o desenvolvimento do nosso projeto.
+Neste projeto estamos usando o 
+
+https://serverless.com/ 
+
+O objetivo é disseminar o conhecimento sobre a ferramenta e demonstrar como usar o framework para facilitar o desenvolvimento de serverless.
